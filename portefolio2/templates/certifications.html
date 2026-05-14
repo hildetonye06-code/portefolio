@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Mes Certifications</h1>
+<div class="certifications-liste">
+    <div class="carte">
+        <div class="certif-image">
+            <!-- Remplace par <img src="chemin/vers/image1.jpg"> -->
+            <div class="placeholder-image">
+                <img src="{{ url_for('static', filename='images/certif1.png') }}" alt="Ma certif1">
+        </div>
+        <h2>Certification Analyse de Données En Excel</h2>
+
+    </div>
+    <div class="carte">
+        <div class="certif-image">
+            <!-- Remplace par <img src="chemin/vers/image2.jpg"> -->
+            <div class="placeholder-image">
+                <img src="{{ url_for('static', filename='images/certif2.png') }}" alt="Ma certif2">
+        </div>
+        <h2>Certification analyse de donees Sur Power BI</h2>
+
+    </div>
+</div>
+{% endblock %}
